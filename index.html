@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDEZ — Internetna Urang Pakenjeng | WiFi Rumah Unlimited Kecamatan Pakenjeng, Garut</title>
+  <meta
+    name="description"
+    content="Layanan internet WiFi rumah INDEZ khusus warga Kecamatan Pakenjeng, Garut. Koneksi cepat, stabil, True Unlimited bebas FUP dengan teknisi lokal siaga."
+  />
+  <meta name="theme-color" content="#0B1F3A" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="INDEZ — Internetna Urang Pakenjeng" />
+  <meta property="og:title" content="INDEZ — Internetna Urang Pakenjeng | WiFi Rumah Cepat &amp; Unlimited" />
+  <meta
+    property="og:description"
+    content="WiFi rumah stabil dan True Unlimited tanpa FUP khusus Kecamatan Pakenjeng, Garut, ditangani teknisi asli Pakenjeng."
+  />
+  <meta property="og:image" content="https://indezio.online/assets/hero-banner.jpeg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="INDEZ — Internetna Urang Pakenjeng" />
+  <meta
+    name="twitter:description"
+    content="WiFi rumah True Unlimited bebas FUP untuk warga Kecamatan Pakenjeng, Garut. Daftar mudah via WhatsApp 085224315551."
+  />
+  <meta name="twitter:image" content="https://indezio.online/assets/hero-banner.jpeg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#071528',
+              900: '#0B1F3A',
+              800: '#0F2A4D',
+              700: '#163A69',
+            },
+            gold: {
+              400: '#F5C451',
+              500: '#F0B941',
+              600: '#DDA32C',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
+    /* Animasi lembut menu mobile & accordion FAQ */
+    .mobile-menu-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.25s ease, opacity 0.2s ease;
+    }
+    .mobile-menu-panel.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .mobile-menu-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.25s ease;
+    }
+    .faq-item.is-open .faq-answer-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="bg-[#0B1F3A] text-white font-sans antialiased selection:bg-[#F0B941] selection:text-[#0B1F3A]">
+
+  <!-- ==================== NAVBAR STICKY ==================== -->
+  <header class="sticky top-0 z-40 bg-[#0B1F3A]/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between gap-2 h-16 sm:h-[72px]">
+        <!-- Brand Logo & Tagline -->
+        <a href="#top" class="flex flex-col justify-center shrink-0 min-w-0 group" aria-label="Beranda INDEZ">
+          <img
+            src="assets/logo.svg"
+            alt="Logo INDEZ"
+            class="h-6 sm:h-8 w-auto self-start object-contain object-left"
+          />
+          <span
+            id="nav-tagline"
+            class="text-[10px] sm:text-[11px] font-medium text-amber-300/90 tracking-wide leading-none mt-0.5 truncate"
+          >
+            Internetna Urang Pakenjeng
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-slate-200" aria-label="Navigasi Utama">
+          <a href="#keunggulan" class="hover:text-[#F0B941] transition-colors">Keunggulan</a>
+          <a href="#paket" class="hover:text-[#F0B941] transition-colors">Paket</a>
+          <a href="#brosur" class="hover:text-[#F0B941] transition-colors">Brosur</a>
+          <a href="#cakupan" class="hover:text-[#F0B941] transition-colors">Cakupan</a>
+          <a href="#faq" class="hover:text-[#F0B941] transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a
+            id="nav-wa-btn"
+            href="https://wa.me/6285224315551"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded-full bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-bold text-xs sm:text-sm px-3.5 sm:px-4 py-2 shadow-md shadow-amber-500/20 transition-all active:scale-[0.98]"
+          >
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+            </svg>
+            <span>Daftar via WA</span>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/15 bg-white/5 text-white hover:bg-white/10 transition-colors"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg id="icon-hamburger" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div id="mobile-menu" class="mobile-menu-panel md:hidden">
+        <div class="mobile-menu-inner">
+          <nav class="pb-4 pt-2 flex flex-col gap-1 border-t border-white/10" aria-label="Menu Mobile">
+            <a href="#keunggulan" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#F0B941] transition-colors">Keunggulan</a>
+            <a href="#paket" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#F0B941] transition-colors">Paket</a>
+            <a href="#brosur" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#F0B941] transition-colors">Brosur</a>
+            <a href="#cakupan" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#F0B941] transition-colors">Cakupan</a>
+            <a href="#faq" class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-[#F0B941] transition-colors">FAQ</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section
+      id="top"
+      class="relative overflow-hidden bg-gradient-to-b from-[#0B1F3A] via-[#0F2A4D] to-[#0B1F3A] pt-4 pb-9 sm:pt-8 sm:pb-16 lg:pt-10 lg:pb-20"
+    >
+      <!-- Ambient Decorative Glow -->
+      <div
+        class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[540px] sm:w-[780px] h-[260px] rounded-full bg-[#F0B941]/10 blur-3xl"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+        <!-- Hero Banner Wrapper (cropping built-in white margin seamlessly) -->
+        <div class="rounded-2xl overflow-hidden shadow-2xl shadow-black/40 border border-amber-400/20 bg-[#0B1F3A] aspect-[2.58/1]">
+          <img
+            src="assets/hero-banner.jpeg"
+            alt="INDEZ — Urang Pakenjeng Hebat, Keluarga Makin Erat dengan WiFi Cepat & Stabil"
+            class="w-full h-full object-cover object-center scale-[1.09] select-none"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
+
+        <!-- Mobile-Friendly Headline, Description & Native HTML CTA Buttons -->
+        <div class="mt-5 sm:mt-8 text-center max-w-3xl mx-auto">
+          <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-white leading-tight">
+            WiFi Rumah Cepat &amp; <span class="text-[#F0B941] whitespace-nowrap">Bebas FUP</span>
+          </h1>
+
+          <p class="mt-2 sm:mt-3 text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed max-w-xl mx-auto">
+            Koneksi stabil untuk keluarga &amp; usaha, dengan teknisi asli Pakenjeng.
+          </p>
+
+          <!-- 2 Native HTML CTA Buttons -->
+          <div class="mt-4 sm:mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-4">
+            <a
+              id="hero-wa-btn"
+              href="https://wa.me/6285224315551"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-extrabold text-sm sm:text-base px-6 py-3 sm:py-3.5 shadow-lg shadow-amber-500/25 transition-all hover:-translate-y-0.5 active:scale-[0.99]"
+            >
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+              </svg>
+              <span>Pasang WiFi Sekarang</span>
+            </a>
+
+            <a
+              href="#paket"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-amber-300/60 bg-white/5 hover:bg-white/10 hover:border-[#F0B941] text-white font-bold text-sm sm:text-base px-6 py-2.5 sm:py-3.5 transition-all"
+            >
+              <span>Lihat Pilihan Paket</span>
+              <svg class="w-4 h-4 text-[#F0B941]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Highlight Points -->
+        <div
+          id="hero-highlights"
+          class="mt-5 sm:mt-8 grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3.5 max-w-4xl mx-auto"
+        >
+          <!-- Diisi dinamis oleh config.js (dengan fallback awal) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEKSI KEUNGGULAN ==================== -->
+    <section id="keunggulan" class="bg-[#0F2A4D] py-14 sm:py-20 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#F0B941] bg-[#F0B941]/10 border border-[#F0B941]/25 px-3.5 py-1 rounded-full">
+            Keunggulan Kami
+          </span>
+          <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+            Kenapa Memilih WiFi <span class="text-[#F0B941]">INDEZ</span>?
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-300">
+            Hadir dari dan untuk masyarakat Kecamatan Pakenjeng dengan layanan jujur, stabil, dan tanggap.
+          </p>
+        </div>
+
+        <div id="keunggulan-grid" class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <!-- Dirender dinamis dari config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEKSI PILIHAN PAKET ==================== -->
+    <section id="paket" class="bg-[#F8FAFC] text-[#0B1F3A] py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#0F2A4D] bg-amber-100 border border-amber-300/70 px-3.5 py-1 rounded-full">
+            Daftar Paket Resmi
+          </span>
+          <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B1F3A] tracking-tight">
+            Pilih Paket Internet Terbaik untuk Rumah Anda
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-600">
+            Semua paket <strong class="text-[#0B1F3A]">True Unlimited tanpa batas kuota &amp; bebas FUP</strong>. Klik pilih paket untuk langsung konsultasi atau daftar via WhatsApp.
+          </p>
+        </div>
+
+        <div id="paket-grid" class="mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7 items-stretch">
+          <!-- Dirender dinamis dari config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEKSI BROSUR RESMI ==================== -->
+    <section id="brosur" class="bg-white text-[#0B1F3A] py-14 sm:py-20 border-t border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Poster Card -->
+          <div class="lg:col-span-5 flex justify-center">
+            <button
+              id="open-brosur-modal"
+              type="button"
+              class="group relative w-full max-w-sm rounded-2xl overflow-hidden shadow-xl shadow-slate-900/15 border border-slate-200 bg-[#0B1F3A] text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-[#F0B941]"
+              aria-label="Klik untuk memperbesar brosur resmi INDEZ"
+            >
+              <img
+                src="assets/brosur.jpeg"
+                alt="Brosur Resmi Paket WiFi INDEZ Kecamatan Pakenjeng"
+                class="w-full h-auto block transition-transform duration-300 group-hover:scale-[1.015]"
+                loading="lazy"
+              />
+              <div class="bg-[#0B1F3A] border-t border-white/10 px-4 py-3 flex items-center justify-between gap-3">
+                <span class="text-xs sm:text-sm font-semibold text-slate-100 group-hover:text-[#F0B941] transition-colors">
+                  Klik gambar untuk memperbesar
+                </span>
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#F0B941] text-[#0B1F3A] shadow shrink-0 group-hover:scale-105 transition-transform">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1 0 6.05 6.05a7.5 7.5 0 0 0 10.6 10.6Zm-5.3-8.1v5.6m-2.8-2.8h5.6" />
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Brochure Description & Actions -->
+          <div class="lg:col-span-7">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#0F2A4D] bg-amber-100 border border-amber-300/70 px-3.5 py-1 rounded-full">
+              Brosur Resmi INDEZ
+            </span>
+            <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B1F3A] tracking-tight">
+              Simpan &amp; Bagikan Info Paket ke Keluarga atau Tetangga
+            </h2>
+            <p class="mt-3.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Unduh brosur resmi WiFi INDEZ untuk disimpan di HP atau dibagikan langsung ke grup WhatsApp keluarga dan warga sekitar di Kecamatan Pakenjeng. Klik gambar brosur di samping kapan saja untuk melihat detailnya dalam ukuran penuh.
+            </p>
+
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-[#DDA32C] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>Lengkap memuat 3 pilihan paket: <strong>5 Mbps</strong>, <strong>10 Mbps (Favorit)</strong>, dan <strong>20 Mbps</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-[#DDA32C] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>Biaya bulanan jelas &amp; transparan tanpa batasan kuota (bebas FUP).</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-[#DDA32C] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>Nomor WhatsApp resmi tercantum langsung di brosur untuk kemudahan konfirmasi.</span>
+              </li>
+            </ul>
+
+            <div class="mt-7 flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <a
+                href="assets/brosur.jpeg"
+                download="Brosur-WiFi-INDEZ-Pakenjeng.jpeg"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-extrabold text-sm sm:text-base px-5 py-3.5 shadow-md shadow-amber-500/20 transition-all"
+              >
+                <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 10l5 5m0 0 5-5m-5 5V3" />
+                </svg>
+                <span>Simpan / Unduh Brosur</span>
+              </a>
+
+              <a
+                id="brosur-wa-btn"
+                href="https://wa.me/6285224315551"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0B1F3A] hover:bg-[#0F2A4D] text-white font-bold text-sm sm:text-base px-5 py-3.5 shadow-md transition-all"
+              >
+                <svg class="w-5 h-5 shrink-0 text-[#F0B941]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+                </svg>
+                <span>Tanya Promo via WA</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEKSI CAKUPAN WILAYAH & CARA PASANG ==================== -->
+    <section id="cakupan" class="bg-[#0B1F3A] text-white py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <!-- Area Banner -->
+        <div class="rounded-2xl bg-gradient-to-r from-[#0F2A4D] to-[#133561] border border-amber-400/25 p-6 sm:p-8 lg:p-10 shadow-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+            <div>
+              <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#0B1F3A] bg-[#F0B941] px-3 py-1 rounded-full">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                </svg>
+                <span>Area Layanan Resmi</span>
+              </div>
+              <h2 id="coverage-headline" class="mt-3 text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Melayani Seluruh Wilayah Kecamatan Pakenjeng
+              </h2>
+              <p class="mt-2 text-sm sm:text-base text-slate-200 max-w-2xl">
+                Cukup kirim nama kampung/desa atau <em>share location</em> rumah Anda melalui WhatsApp agar tim lokal kami dapat segera memeriksa titik jalur terdekat.
+              </p>
+            </div>
+            <div class="shrink-0">
+              <a
+                id="coverage-wa-btn"
+                href="https://wa.me/6285224315551"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-extrabold text-sm sm:text-base px-5 py-3.5 transition-all"
+              >
+                <span>Cek Jangkauan Rumah Saya</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Steps Installation -->
+        <div class="mt-12 text-center max-w-2xl mx-auto">
+          <h3 class="text-xl sm:text-2xl font-extrabold text-white">
+            3 Langkah Mudah Pasang WiFi <span class="text-[#F0B941]">INDEZ</span>
+          </h3>
+          <p class="mt-2 text-sm sm:text-base text-slate-300">
+            Proses cepat dan praktis, tidak pakai ribet.
+          </p>
+        </div>
+
+        <div id="steps-grid" class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <!-- Dirender dinamis dari config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEKSI FAQ ==================== -->
+    <section id="faq" class="bg-[#F8FAFC] text-[#0B1F3A] py-14 sm:py-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#0F2A4D] bg-amber-100 border border-amber-300/70 px-3.5 py-1 rounded-full">
+            Tanya Jawab
+          </span>
+          <h2 class="mt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B1F3A] tracking-tight">
+            Pertanyaan yang Sering Diajukan
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-slate-600">
+            Masih ada pertanyaan lain? Admin dan teknisi lokal kami siap membantu Anda via WhatsApp.
+          </p>
+        </div>
+
+        <div id="faq-list" class="mt-8 sm:mt-10 space-y-3.5">
+          <!-- Dirender dinamis dari config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA PENUTUP ==================== -->
+    <section class="bg-gradient-to-b from-[#0F2A4D] to-[#0B1F3A] py-14 sm:py-16 border-t border-white/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
+          Saatnya Beralih ke WiFi Asli Pakenjeng yang <span class="text-[#F0B941]">Cepat &amp; Hemat</span>
+        </h2>
+        <p class="mt-3 text-sm sm:text-base lg:text-lg text-slate-200 max-w-2xl mx-auto">
+          Daftar hari ini lewat WhatsApp. Cukup chat admin untuk cek lokasi rumah Anda dan jadwalkan pemasangan.
+        </p>
+        <div class="mt-7 flex justify-center">
+          <a
+            id="closing-wa-btn"
+            href="https://wa.me/6285224315551"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-2xl bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-extrabold text-base sm:text-lg px-7 py-4 shadow-xl shadow-amber-500/25 transition-all hover:-translate-y-0.5"
+          >
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+            </svg>
+            <span id="closing-wa-label">Daftar via WhatsApp: 085224315551</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (#071528) ==================== -->
+  <footer class="bg-[#071528] text-slate-300 border-t border-white/10 pt-10 pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 pb-8 border-b border-white/10">
+        <!-- Brand -->
+        <div>
+          <img src="assets/logo.svg" alt="Logo INDEZ" class="h-8 w-auto" />
+          <p id="footer-tagline" class="mt-2 text-sm text-amber-300/90 font-medium">
+            Internetna Urang Pakenjeng
+          </p>
+          <p id="footer-area" class="mt-1 text-xs text-slate-400">
+            Kecamatan Pakenjeng, Garut
+          </p>
+        </div>
+
+        <!-- Footer Navigation -->
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-300" aria-label="Navigasi Footer">
+          <a href="#keunggulan" class="hover:text-[#F0B941] transition-colors">Keunggulan</a>
+          <a href="#paket" class="hover:text-[#F0B941] transition-colors">Paket</a>
+          <a href="#brosur" class="hover:text-[#F0B941] transition-colors">Brosur</a>
+          <a href="#cakupan" class="hover:text-[#F0B941] transition-colors">Cakupan</a>
+          <a href="#faq" class="hover:text-[#F0B941] transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Dynamic Social Media Container (ditampilkan hanya jika URL terisi di config.js) -->
+        <div id="social-wrapper" class="hidden items-center gap-3" aria-label="Media Sosial INDEZ">
+          <!-- Dirender dinamis dari config.js -->
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Admin Link -->
+      <div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-slate-400">
+        <p id="footer-copyright">© 2026 INDEZ — Internetna Urang Pakenjeng</p>
+        <div>
+          <a
+            id="admin-login-link"
+            href="https://billing.indezio.online"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-slate-400 hover:text-[#F0B941] underline underline-offset-4 decoration-slate-600 hover:decoration-[#F0B941] transition-colors"
+          >
+            Login Pengelola
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL LIGHTBOX BROSUR ==================== -->
+  <div
+    id="brosur-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="brosur-modal-title"
+  >
+    <div class="relative w-full max-w-lg max-h-[92vh] flex flex-col rounded-2xl bg-[#0B1F3A] border border-white/15 shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-4 py-3 border-b border-white/10">
+        <h3 id="brosur-modal-title" class="text-sm font-bold text-white">
+          Brosur Resmi WiFi INDEZ
+        </h3>
+        <button
+          id="close-brosur-modal"
+          type="button"
+          class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors"
+          aria-label="Tutup tampilan brosur"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="overflow-y-auto p-3 sm:p-4 bg-[#071528]">
+        <img
+          src="assets/brosur.jpeg"
+          alt="Brosur Resmi WiFi INDEZ Ukuran Penuh"
+          class="w-full h-auto rounded-xl mx-auto"
+        />
+      </div>
+      <div class="px-4 py-3 border-t border-white/10 flex items-center justify-end gap-2 bg-[#0B1F3A]">
+        <a
+          href="assets/brosur.jpeg"
+          download="Brosur-WiFi-INDEZ-Pakenjeng.jpeg"
+          class="inline-flex items-center gap-1.5 rounded-lg bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-bold text-xs sm:text-sm px-4 py-2 transition-colors"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 10l5 5m0 0 5-5m-5 5V3" />
+          </svg>
+          <span>Unduh Brosur</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOMBOL WHATSAPP MELAYANG ==================== -->
+  <a
+    id="floating-wa-btn"
+    href="https://wa.me/6285224315551"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat Admin INDEZ via WhatsApp"
+    class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm px-4 py-3 shadow-xl shadow-black/30 ring-2 ring-white/80 transition-all hover:scale-105 active:scale-95"
+  >
+    <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+    </svg>
+    <span class="hidden sm:inline">Chat WA</span>
+  </a>
+
+  <!-- ==================== KONFIGURASI & LOGIKA HALAMAN ==================== -->
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.INDEZ_CONFIG || {};
+      const waNumber = (cfg.whatsapp && cfg.whatsapp.number) || "6285224315551";
+      const waDisplay = (cfg.whatsapp && cfg.whatsapp.display) || "085224315551";
+
+      function buildWaUrl(message) {
+        return `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      // Bind teks brand & URL WhatsApp utama
+      if (cfg.brand) {
+        const navTagline = document.getElementById("nav-tagline");
+        const footerTagline = document.getElementById("footer-tagline");
+        const footerArea = document.getElementById("footer-area");
+        const coverageHeadline = document.getElementById("coverage-headline");
+        const footerCopyright = document.getElementById("footer-copyright");
+        const adminLink = document.getElementById("admin-login-link");
+
+        if (navTagline && cfg.brand.tagline) navTagline.textContent = cfg.brand.tagline;
+        if (footerTagline && cfg.brand.tagline) footerTagline.textContent = cfg.brand.tagline;
+        if (footerArea && cfg.brand.area) footerArea.textContent = cfg.brand.area;
+        if (coverageHeadline && cfg.brand.coverageHeadline) {
+          coverageHeadline.textContent = cfg.brand.coverageHeadline;
+        }
+        if (footerCopyright) {
+          footerCopyright.textContent = `© ${cfg.brand.copyrightYear || "2026"} ${cfg.brand.name || "INDEZ"} — ${cfg.brand.tagline || "Internetna Urang Pakenjeng"}`;
+        }
+        if (adminLink) {
+          if (cfg.brand.adminUrl) adminLink.href = cfg.brand.adminUrl;
+          if (cfg.brand.adminLabel) adminLink.textContent = cfg.brand.adminLabel;
+        }
+      }
+
+      const waTargets = [
+        { id: "nav-wa-btn", msg: cfg.whatsapp?.navbarMessage || "Halo Admin INDEZ, saya ingin daftar pasang WiFi INDEZ." },
+        { id: "hero-wa-btn", msg: cfg.whatsapp?.heroMessage || "Halo Admin INDEZ, saya ingin pasang WiFi INDEZ sekarang." },
+        { id: "brosur-wa-btn", msg: cfg.whatsapp?.promoMessage || "Halo Admin INDEZ, mohon info promo pemasangan terbaru." },
+        {
+          id: "coverage-wa-btn",
+          msg: `Halo Admin INDEZ, saya mau cek jangkauan pemasangan WiFi di wilayah Kecamatan Pakenjeng.`,
+        },
+        { id: "closing-wa-btn", msg: cfg.whatsapp?.footerMessage || "Halo Admin INDEZ, saya mau pasang WiFi INDEZ di rumah saya." },
+        { id: "floating-wa-btn", msg: cfg.whatsapp?.floatingMessage || "Halo Admin INDEZ, saya mau tanya layanan WiFi INDEZ." },
+      ];
+
+      waTargets.forEach(({ id, msg }) => {
+        const el = document.getElementById(id);
+        if (el) el.href = buildWaUrl(msg);
+      });
+
+      const closingLabel = document.getElementById("closing-wa-label");
+      if (closingLabel) {
+        closingLabel.textContent = `Daftar via WhatsApp: ${waDisplay}`;
+      }
+
+      // Peta Ikon SVG ringan
+      const icons = {
+        speed: `<svg class="w-4 h-4 text-[#F0B941] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7Z"/></svg>`,
+        infinity: `<svg class="w-4 h-4 text-[#F0B941] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8Z"/></svg>`,
+        wallet: `<svg class="w-4 h-4 text-[#F0B941] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm13 5h5"/></svg>`,
+        pin: `<svg class="w-4 h-4 text-[#F0B941] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>`,
+        benefitInfinity: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8Z"/></svg>`,
+        wrench: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>`,
+        home: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg>`,
+      };
+
+      // Render 4 Highlight Chips di Hero
+      const heroHighlightsEl = document.getElementById("hero-highlights");
+      if (heroHighlightsEl && Array.isArray(cfg.heroHighlights)) {
+        heroHighlightsEl.innerHTML = cfg.heroHighlights
+          .map(
+            (item) => `
+            <div class="flex items-center gap-2 sm:gap-2.5 rounded-xl bg-white/[0.06] border border-white/10 px-2.5 py-2 sm:px-3.5 sm:py-2.5 text-left">
+              <div class="flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#F0B941]/15 shrink-0">
+                ${icons[item.icon] || icons.speed}
+              </div>
+              <span class="text-xs sm:text-sm font-semibold text-slate-100 leading-tight">${escapeHtml(item.label)}</span>
+            </div>`
+          )
+          .join("");
+      }
+
+      // Render Seksi Keunggulan
+      const keunggulanEl = document.getElementById("keunggulan-grid");
+      if (keunggulanEl && Array.isArray(cfg.keunggulan)) {
+        const benefitIconMap = {
+          infinity: icons.benefitInfinity,
+          wrench: icons.wrench,
+          home: icons.home,
+        };
+
+        keunggulanEl.innerHTML = cfg.keunggulan
+          .map(
+            (item) => `
+            <article class="rounded-2xl bg-[#0B1F3A]/90 border border-white/10 hover:border-[#F0B941]/45 p-6 sm:p-7 transition-all shadow-lg">
+              <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-[#F0B941]/15 text-[#F0B941] border border-[#F0B941]/25">
+                ${benefitIconMap[item.icon] || icons.benefitInfinity}
+              </div>
+              <h3 class="mt-5 text-lg sm:text-xl font-bold text-white leading-snug">
+                ${escapeHtml(item.title)}
+              </h3>
+              <p class="mt-2.5 text-sm sm:text-base text-slate-300 leading-relaxed">
+                ${escapeHtml(item.description)}
+              </p>
+            </article>`
+          )
+          .join("");
+      }
+
+      // Render Seksi Pilihan Paket
+      const paketGridEl = document.getElementById("paket-grid");
+      if (paketGridEl && Array.isArray(cfg.paket)) {
+        paketGridEl.innerHTML = cfg.paket
+          .map((pkg) => {
+            const isFeatured = Boolean(pkg.featured);
+            const waText = `Halo Admin INDEZ, saya mau pilih ${pkg.name} (${pkg.speed} ${pkg.quotaLabel}) seharga ${pkg.price} ${pkg.period}. Mohon info pemasangan di Kecamatan Pakenjeng.`;
+            const waHref = buildWaUrl(waText);
+
+            const cardClass = isFeatured
+              ? "relative flex flex-col rounded-2xl bg-white border-2 border-[#F0B941] shadow-2xl shadow-amber-500/15 ring-4 ring-[#F0B941]/15 p-6 sm:p-7"
+              : "relative flex flex-col rounded-2xl bg-white border border-slate-200 shadow-lg shadow-slate-900/5 hover:border-slate-300 p-6 sm:p-7 transition-all";
+
+            const badgeHtml = pkg.badge
+              ? `<span class="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1 rounded-full bg-[#F0B941] text-[#0B1F3A] text-xs font-extrabold tracking-wider uppercase px-4 py-1 shadow-md">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 0 0-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292Z"/></svg>
+                  ${escapeHtml(pkg.badge)}
+                </span>`
+              : "";
+
+            const ctaClass = isFeatured
+              ? "mt-7 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#F0B941] hover:bg-[#DDA32C] text-[#0B1F3A] font-extrabold text-sm sm:text-base px-5 py-3.5 shadow-md shadow-amber-500/20 transition-all"
+              : "mt-7 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#0B1F3A] hover:bg-[#0F2A4D] text-white font-bold text-sm sm:text-base px-5 py-3.5 transition-all";
+
+            const speedBadgeClass = isFeatured
+              ? "inline-flex items-center gap-1.5 rounded-lg bg-amber-100 text-[#0B1F3A] border border-amber-300/80 text-xs sm:text-sm font-bold px-3 py-1"
+              : "inline-flex items-center gap-1.5 rounded-lg bg-slate-100 text-[#0F2A4D] border border-slate-200 text-xs sm:text-sm font-bold px-3 py-1";
+
+            const featuresHtml = Array.isArray(pkg.features)
+              ? pkg.features
+                  .map(
+                    (feat) => `
+                  <li class="flex items-start gap-2.5 text-sm text-slate-600">
+                    <svg class="w-4 h-4 text-[#DDA32C] shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span>${escapeHtml(feat)}</span>
+                  </li>`
+                  )
+                  .join("")
+              : "";
+
+            return `
+              <article class="${cardClass}">
+                ${badgeHtml}
+                <div class="flex items-start justify-between gap-3 ${pkg.badge ? "pt-2" : ""}">
+                  <div>
+                    <h3 class="text-xl font-extrabold text-[#0B1F3A]">${escapeHtml(pkg.name)}</h3>
+                    <p class="mt-1 text-sm text-slate-600">${escapeHtml(pkg.description)}</p>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <span class="${speedBadgeClass}">
+                    <svg class="w-4 h-4 text-[#DDA32C]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 0 1 7.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+                    </svg>
+                    <span>${escapeHtml(pkg.speed)} ${escapeHtml(pkg.quotaLabel)}</span>
+                  </span>
+                </div>
+
+                <div class="mt-5 pb-5 border-b border-slate-200 flex items-baseline gap-1.5">
+                  <span class="text-3xl sm:text-[34px] font-extrabold text-[#0B1F3A] tracking-tight">${escapeHtml(pkg.price)}</span>
+                  <span class="text-sm font-semibold text-slate-500">${escapeHtml(pkg.period)}</span>
+                </div>
+
+                <ul class="mt-5 space-y-2.5 flex-1">
+                  ${featuresHtml}
+                </ul>
+
+                <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="${ctaClass}">
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.88.52 3.71 1.5 5.3L2 22l4.84-1.46A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.64-3.07-1.33-5.07-4.43-5.22-4.63-.15-.21-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.39.82-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.54-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.52.31.15.49.13.67-.08.18-.2.77-.9.98-1.21.2-.31.41-.26.69-.15.28.1 1.79.84 2.1 1 .31.15.51.23.59.36.08.13.08.75-.17 1.45Z" />
+                  </svg>
+                  <span>Pilih Paket Ini</span>
+                </a>
+              </article>`;
+          })
+          .join("");
+      }
+
+      // Render 3 Langkah Cara Pasang
+      const stepsGridEl = document.getElementById("steps-grid");
+      if (stepsGridEl && Array.isArray(cfg.steps)) {
+        stepsGridEl.innerHTML = cfg.steps
+          .map(
+            (step) => `
+            <div class="rounded-2xl bg-[#0F2A4D]/90 border border-white/10 p-6">
+              <div class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#F0B941] text-[#0B1F3A] font-extrabold text-lg shadow">
+                ${escapeHtml(step.number)}
+              </div>
+              <h4 class="mt-4 text-lg font-bold text-white">${escapeHtml(step.number)}. ${escapeHtml(step.title)}</h4>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">${escapeHtml(step.description)}</p>
+            </div>`
+          )
+          .join("");
+      }
+
+      // Render Seksi FAQ Accordion
+      const faqListEl = document.getElementById("faq-list");
+      if (faqListEl && Array.isArray(cfg.faq)) {
+        faqListEl.innerHTML = cfg.faq
+          .map((item, idx) => {
+            const openByDefault = idx === 0;
+            return `
+              <div class="faq-item ${openByDefault ? "is-open" : ""} rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden">
+                <button
+                  type="button"
+                  class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left font-bold text-sm sm:text-base text-[#0B1F3A] hover:bg-slate-50/80 transition-colors"
+                  aria-expanded="${openByDefault ? "true" : "false"}"
+                  aria-controls="faq-panel-${idx}"
+                >
+                  <span>${escapeHtml(item.question)}</span>
+                  <svg class="faq-chevron w-5 h-5 text-[#DDA32C] shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div id="faq-panel-${idx}" class="faq-answer-panel">
+                  <div class="faq-answer-inner">
+                    <p class="px-5 pb-5 sm:px-6 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                      ${escapeHtml(item.answer)}
+                    </p>
+                  </div>
+                </div>
+              </div>`;
+          })
+          .join("");
+
+        faqListEl.querySelectorAll(".faq-trigger").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const parent = btn.closest(".faq-item");
+            if (!parent) return;
+            const willOpen = !parent.classList.contains("is-open");
+            parent.classList.toggle("is-open", willOpen);
+            btn.setAttribute("aria-expanded", String(willOpen));
+          });
+        });
+      }
+
+      // Render Ikon Media Sosial (hanya jika URL di config.js terisi)
+      const socialWrapper = document.getElementById("social-wrapper");
+      if (socialWrapper && cfg.socialMedia) {
+        const socialIcons = {
+          instagram: {
+            label: "Instagram INDEZ",
+            svg: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.15 2.4a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/></svg>`,
+          },
+          facebook: {
+            label: "Facebook INDEZ",
+            svg: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.5-1.46h1.6V4.96c-.28-.04-1.23-.12-2.34-.12-2.31 0-3.9 1.41-3.9 4v2.16H7.7v3h2.66v8h3.14Z"/></svg>`,
+          },
+          tiktok: {
+            label: "TikTok INDEZ",
+            svg: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2-2.75V9.4a6.35 6.35 0 1 0 5.45 6.28V8.81a8.18 8.18 0 0 0 4.77 1.52V6.9a4.8 4.8 0 0 1-1-.21Z"/></svg>`,
+          },
+          youtube: {
+            label: "YouTube INDEZ",
+            svg: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46A2.75 2.75 0 0 0 2.42 7.2 28.9 28.9 0 0 0 2 12c0 1.63.14 3.24.42 4.81a2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95c.28-1.57.42-3.18.42-4.81 0-1.63-.14-3.24-.42-4.81ZM10 15.1V8.9L15.4 12 10 15.1Z"/></svg>`,
+          },
+        };
+
+        const activeSocials = Object.entries(cfg.socialMedia)
+          .filter(([key, url]) => typeof url === "string" && url.trim() !== "" && socialIcons[key])
+          .map(([key, url]) => {
+            const meta = socialIcons[key];
+            return `
+              <a
+                href="${escapeHtml(url.trim())}"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="${meta.label}"
+                class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 hover:bg-[#F0B941] text-slate-200 hover:text-[#0B1F3A] transition-colors"
+              >
+                ${meta.svg}
+              </a>`;
+          });
+
+        if (activeSocials.length > 0) {
+          socialWrapper.innerHTML = activeSocials.join("");
+          socialWrapper.classList.remove("hidden");
+          socialWrapper.classList.add("flex");
+        }
+      }
+
+      // Kontrol Menu Hamburger Mobile
+      const toggleBtn = document.getElementById("mobile-menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const iconHamburger = document.getElementById("icon-hamburger");
+      const iconClose = document.getElementById("icon-close");
+
+      function setMobileMenu(open) {
+        if (!toggleBtn || !mobileMenu) return;
+        mobileMenu.classList.toggle("is-open", open);
+        toggleBtn.setAttribute("aria-expanded", String(open));
+        if (iconHamburger) iconHamburger.classList.toggle("hidden", open);
+        if (iconClose) iconClose.classList.toggle("hidden", !open);
+      }
+
+      if (toggleBtn && mobileMenu) {
+        toggleBtn.addEventListener("click", () => {
+          setMobileMenu(!mobileMenu.classList.contains("is-open"));
+        });
+        mobileMenu.querySelectorAll(".mobile-nav-link").forEach((link) => {
+          link.addEventListener("click", () => setMobileMenu(false));
+        });
+      }
+
+      // Modal Lightbox Brosur
+      const openModalBtn = document.getElementById("open-brosur-modal");
+      const closeModalBtn = document.getElementById("close-brosur-modal");
+      const brosurModal = document.getElementById("brosur-modal");
+
+      function setModalOpen(open) {
+        if (!brosurModal) return;
+        brosurModal.classList.toggle("hidden", !open);
+        brosurModal.classList.toggle("flex", open);
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+
+      if (openModalBtn && brosurModal) {
+        openModalBtn.addEventListener("click", () => setModalOpen(true));
+      }
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener("click", () => setModalOpen(false));
+      }
+      if (brosurModal) {
+        brosurModal.addEventListener("click", (e) => {
+          if (e.target === brosurModal) setModalOpen(false);
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !brosurModal.classList.contains("hidden")) {
+            setModalOpen(false);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

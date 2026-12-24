@@ -1,0 +1,23 @@
+# Sistem Operasi & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependensi & Log
+node_modules/
+*.log
+npm-debug.log*
+
+# Environment & Rahasia
+.env
+.env.*
+
+# File Pengujian & Screenshot Sementara
+verify.mjs
+scratch/
+*.tmp
+*.bak
+*.png
+!assets/*.png

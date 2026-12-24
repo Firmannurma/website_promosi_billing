@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 50" fill="none" role="img" aria-label="Logo INDEZ">
+  <defs>
+    <linearGradient id="indez-gold" x1="129" y1="4" x2="151" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7CC5B"/>
+      <stop offset="100%" stop-color="#E5A222"/>
+    </linearGradient>
+  </defs>
+  <!-- Wordmark INDEZ -->
+  <g fill="#FFFFFF">
+    <!-- I -->
+    <rect x="4" y="18" width="6.2" height="28" rx="1.4"/>
+    <!-- N -->
+    <path d="M17 46V18H23.2L34.8 35.8V18H41V46H34.8L23.2 28.2V46H17Z"/>
+    <!-- D -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M48 18H59C67.5 18 72.5 23.2 72.5 32C72.5 40.8 67.5 46 59 46H48V18ZM54.2 23.8V40.2H58.8C63.8 40.2 66.2 37.2 66.2 32C66.2 26.8 63.8 23.8 58.8 23.8H54.2Z"/>
+    <!-- E -->
+    <path d="M79 18H99V23.6H85.2V29.1H97.2V34.6H85.2V40.4H99.5V46H79V18Z"/>
+    <!-- Z -->
+    <path d="M105.5 18H127V23.6L113.2 40.4H127.5V46H105V40.4L118.8 23.6H105.5V18Z"/>
+  </g>
+  <!-- Gold WiFi signal arcs -->
+  <g stroke="url(#indez-gold)" stroke-linecap="round" fill="none">
+    <path d="M129.7 17.5A8.5 8.5 0 0 1 137.5 25.3" stroke-width="3.2"/>
+    <path d="M130.3 11.1A15 15 0 0 1 143.9 24.7" stroke-width="3.4"/>
+    <path d="M130.9 4.6A21.5 21.5 0 0 1 150.4 24.1" stroke-width="3.6"/>
+  </g>
+</svg>
