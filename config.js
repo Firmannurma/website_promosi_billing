@@ -162,6 +162,69 @@ window.INDEZ_CONFIG = {
   ],
 
   /**
+   * Tim & Struktur Layanan (#tim)
+   * - Ubah status menjadi "active" dan isi path file pada `image` ketika foto sudah siap.
+   * - Item berstatus "active" dengan `image` terisi otomatis tampil sebagai kartu foto 16:9 penuh.
+   */
+  team: [
+    {
+      id: "manajer",
+      role: "Manajer",
+      subtitle: "Manajer Operasional",
+      badge: "Segera Hadir",
+      status: "coming_soon",
+      image: "",
+      icon: "manager",
+      description:
+        "Manajemen operasional, pengembangan jaringan, serta peningkatan mutu layanan pelanggan di Kecamatan Pakenjeng.",
+      highlights: [
+        "Manajemen operasional & perluasan jaringan",
+        "Pengawasan standar kualitas layanan pelanggan",
+      ],
+      ctaLabel: "Hubungi Admin via WA",
+      waMessage:
+        "Halo Admin INDEZ, saya ingin menyampaikan pertanyaan atau kerja sama terkait layanan WiFi INDEZ di Pakenjeng.",
+    },
+    {
+      id: "noc",
+      role: "NOC",
+      subtitle: "Network Operations Center",
+      badge: "Segera Hadir",
+      status: "coming_soon",
+      image: "",
+      icon: "noc",
+      description:
+        "Pemantauan kestabilan server, pengelolaan bandwidth, dan penjagaan kualitas trafik jaringan selama 24/7.",
+      highlights: [
+        "Monitoring kestabilan server & trafik 24/7",
+        "Pengelolaan bandwidth & rute jaringan pusat",
+      ],
+      ctaLabel: "Tanya Layanan via WA",
+      waMessage:
+        "Halo Admin INDEZ, saya ingin konsultasi mengenai kestabilan jaringan dan paket WiFi INDEZ.",
+    },
+    {
+      id: "teknisi",
+      role: "Teknisi Jaringan",
+      subtitle: "Tim Lapangan INDEZ Pakenjeng",
+      badge: "Teknisi Lapangan • Siaga Cepat",
+      status: "active",
+      image: "assets/TEKNISI_INDEZ_ONLINE_1280x720.jpg",
+      icon: "technician",
+      description:
+        "Instalasi perangkat rumah tangga yang rapi, pengecekan jalur kabel/ODP, serta penanganan gangguan cepat oleh teknisi lokal Pakenjeng.",
+      highlights: [
+        "Instalasi perangkat & jalur kabel rumah rapi",
+        "Monitoring jalur ODP & troubleshooting akurat",
+        "Respon cepat langsung oleh teknisi lokal Pakenjeng",
+      ],
+      ctaLabel: "Hubungi Teknisi via WA",
+      waMessage:
+        "Halo Tim Teknisi INDEZ, saya butuh bantuan pengecekan jaringan atau jadwal pasang WiFi di Kecamatan Pakenjeng.",
+    },
+  ],
+
+  /**
    * Daftar Pertanyaan Umum / FAQ (#faq)
    */
   faq: [
