@@ -4,7 +4,6 @@ Website promosi resmi (landing page statis 1 halaman) untuk layanan internet WiF
 
 - **Website Utama:** [https://indezio.online](https://indezio.online)
 - **Portal Billing / Login Pengelola:** [https://billing.indezio.online](https://billing.indezio.online)
-- **Layanan Pelanggan & Pemasangan (WhatsApp):** `085224315551` (`https://wa.me/6285224315551`)
 - **Cakupan Layanan:** Seluruh wilayah Kecamatan Pakenjeng, Garut
 
 ---
