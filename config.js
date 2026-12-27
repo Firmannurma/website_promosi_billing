@@ -12,6 +12,8 @@ window.INDEZ_CONFIG = {
     area: "Kecamatan Pakenjeng, Garut",
     coverageHeadline: "Melayani Seluruh Wilayah Kecamatan Pakenjeng",
     copyrightYear: "2026",
+    billingLabel: "Login Billing",
+    billingUrl: "https://billing.indezio.online",
     adminLabel: "Login Pengelola",
     adminUrl: "https://billing.indezio.online",
   },
